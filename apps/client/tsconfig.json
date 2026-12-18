@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "composite": false,
+    "noEmit": true
+  },
+  "include": ["dev/**/*", "src/**/*", "vite.config.ts"],
+  "references": [
+    { "path": "../../packages/formats" },
+    { "path": "../../packages/sim" },
+    { "path": "../../packages/game" },
+    { "path": "../../packages/render" }
+  ]
+}

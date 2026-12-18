@@ -1,0 +1,41 @@
+{
+  "name": "vanguard-engine",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Mobile browser skirmish with the Vanguard Engine original asset set",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuz940724-gif/vanguard-mobile.git"
+  },
+  "homepage": "https://yuz940724-gif.github.io/vanguard-mobile/",
+  "bugs": {
+    "url": "https://github.com/yuz940724-gif/vanguard-mobile/issues"
+  },
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint packages/*/src apps/client/src apps/client/dev",
+    "typecheck": "tsc -b && tsc -p apps/client/tsconfig.json --noEmit",
+    "build:mobile": "npm run pack:mobile && cd apps/client && vite build --config mobile.config.mjs",
+    "preview:mobile": "cd apps/client && vite preview --config mobile.config.mjs --host 127.0.0.1",
+    "pack:mobile": "npm run build && vite-node apps/client/dev/mobilePack.mjs",
+    "test:mobile": "vite-node apps/client/dev/testMobile.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^3.2.7"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

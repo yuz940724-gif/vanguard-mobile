@@ -1,0 +1,17 @@
+{
+  "name": "@vanguard/sim",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Headless, bitwise-deterministic simulation core. Fixed-point integer math only \u2014 no floats, no Math.random, no Date, no unordered iteration.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./*": "./dist/*.js"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "general": {
+    "buildSpeedFx": 58982,
+    "refundPercent": 50,
+    "growthRateFx": 131072,
+    "tiberiumGrows": true,
+    "oreValuePerBail": 22,
+    "baseUnit": "SMCV",
+    "harvesterUnit": "HARV",
+    "veteranRatioFx": 196608,
+    "veteranCombatFx": 72090,
+    "veteranSpeedFx": 78643,
+    "veteranArmorFx": 98304,
+    "veteranRofFx": 49152,
+    "lowPowerPenaltyModifierFx": 65536,
+    "minLowPowerProductionSpeedFx": 32768,
+    "maxLowPowerProductionSpeedFx": 52429,
+    "multipleFactoryFx": 52429
+  },
+  "buildings": {
+    "NACNST": {
+      "typeName": "NACNST",
+      "cost": 2500,
+      "strength": 1200,
+      "power": 0,
+      "powered": false,
+      "storage": 0,
+      "foundation": {
+        "w": 3,
+        "h": 3
+      },
+      "buildCat": "Tech",
+      "adjacentRange": 3,
+      "factoryKind": "building",
+      "sight": 6,
+      "isBaseNormal": true,
+      "isConYard": true,
+      "isRefinery": false,
+      "freeUnit": "",
+      "techLevel": -1,
+      "prerequisites": [],
+      "buildTimeMultiplierFx": 65536,
+      "armor": 8,
+      "primaryWeapon": "",
+      "secondaryWeapon": ""
+    },
+    "NAPOWR": {
+      "typeName": "NAPOWR",
+      "cost": 750,
+      "strength": 700,
+      "power": 160,
+      "powered": false,
+      "storage": 0,
+      "foundation": {
+        "w": 2,
+        "h": 2
+      },
+      "buildCat": "Power",
+      "adjacentRange": 2,
+      "factoryKind": "none",
+      "sight": 5,
+      "isBaseNormal": true,
+      "isConYard": false,
+      "isRefinery": false,
+      "freeUnit": "",
+      "techLevel": 1,
+      "prerequisites": [
+        [
+          "NACNST"
+        ]
+      ],
+      "buildTimeMultiplierFx": 65536,
+      "armor": 8,
+      "primaryWeapon": "",
+      "secondaryWeapon": ""
+    },
+    "NAREFN": {
+      "typeName": "NAREFN",
+      "cost": 2000,
+      "strength": 950,
+      "power": -40,
+      "powered": false,
+      "storage": 1600,
+      "foundation": {
+        "w": 3,
+        "h": 2
+      },
+      "buildCat": "Resource",
+      "adjacentRange": 2,
+      "factoryKind": "none",
+      "sight": 5,
+      "isBaseNormal": true,
+      "isConYard": false,
+      "isRefinery": true,
+      "freeUnit": "HARV",
+      "techLevel": 1,
+      "prerequisites": [
+        [
+          "NAPOWR"
+        ]
+      ],
+      "buildTimeMultiplierFx": 65536,
+      "armor": 8,
+      "primaryWeapon": "",
+      "secondaryWeapon": ""
+    },
+    "NAHAND": {
+      "typeName": "NAHAND",
+      "cost": 550,
+      "strength": 800,
+      "power": -20,
+      "powered": false,
+      "storage": 0,
+      "foundation": {
+        "w": 2,
+        "h": 2
+      },
+      "buildCat": "Infantry",
+      "adjacentRange": 2,
+      "factoryKind": "infantry",
+      "sight": 5,
+      "isBaseNormal": true,
+      "isConYard": false,
+      "isRefinery": false,
+      "freeUnit": "",
+      "techLevel": 2,
+      "prerequisites": [
+        [
+          "NAPOWR"
+        ]
+      ],
+      "buildTimeMultiplierFx": 65536,
+      "armor": 8,
+      "primaryWeapon": "",
+      "secondaryWeapon": ""
+    },
+    "NAWEAP": {
+      "typeName": "NAWEAP",
+      "cost": 2000,
+      "strength": 1000,
+      "power": -50,
+      "powered": false,
+      "storage": 0,
+      "foundation": {
+        "w": 3,
+        "h": 3
+      },
+      "buildCat": "Vehicle",
+      "adjacentRange": 2,
+      "factoryKind": "vehicle",
+      "sight": 5,
+      "isBaseNormal": true,
+      "isConYard": false,
+      "isRefinery": false,
+      "freeUnit": "",
+      "techLevel": 2,
+      "prerequisites": [
+        [
+          "NAREFN"
+        ]
+      ],
+      "buildTimeMultiplierFx": 65536,
+      "armor": 8,
+      "primaryWeapon": "",
+      "secondaryWeapon": ""
+    },
+    "NARADR": {
+      "typeName": "NARADR",
+      "cost": 1000,
+      "strength": 750,
+      "power": -50,
+      "powered": false,
+      "storage": 0,
+      "foundation": {
+        "w": 2,
+        "h": 2
+      },
+      "buildCat": "Tech",
+      "adjacentRange": 2,
+      "factoryKind": "none",
+      "sight": 5,
+      "isBaseNormal": true,
+      "isConYard": false,
+      "isRefinery": false,
+      "freeUnit": "",
+      "techLevel": 3,
+      "prerequisites": [
+        [
+          "NAREFN"
+        ]
+      ],
+      "buildTimeMultiplierFx": 65536,
+      "armor": 8,
+      "primaryWeapon": "",
+      "secondaryWeapon": ""
+    },
+    "NALASR": {
+      "typeName": "NALASR",
+      "cost": 700,
+      "strength": 600,
+      "power": -30,
+      "powered": true,
+      "storage": 0,
+      "foundation": {
+        "w": 1,
+        "h": 1
+      },
+      "buildCat": "Combat",
+      "adjacentRange": 2,
+      "factoryKind": "none",
+      "sight": 5,
+      "isBaseNormal": true,
+      "isConYard": false,
+      "isRefinery": false,
+      "freeUnit": "",
+      "techLevel": 2,
+      "prerequisites": [
+        [
+          "NAPOWR"
+        ]
+      ],
+      "buildTimeMultiplierFx": 65536,
+      "armor": 8,
+      "primaryWeapon": "SENTRYGUN",
+      "secondaryWeapon": ""
+    }
+  },
+  "units": {
+    "E2": {
+      "typeName": "E2",
+      "cost": 120,
+      "strength": 110,
+      "speed": 5,
+      "sight": 4,
+      "techLevel": 2,
+      "prerequisites": [
+        [
+          "NAHAND"
+        ]
+      ],
+      "buildTimeMultiplierFx": 65536,
+      "isInfantry": true,
+      "hasTurret": false,
+      "rot": 20,
+      "isHarvester": false,
+      "armor": 6,
+      "primaryWeapon": "RIFLE",
+      "secondaryWeapon": "",
+      "guardRangeLeptons": 1280,
+      "vetHasRof": false,
+      "eliteHasRof": false,
+      "vetHasStronger": false,
+      "eliteHasStronger": false,
+      "vetHasFirepower": false,
+      "eliteHasFirepower": false,
+      "vetHasFaster": false,
+      "eliteHasFaster": false
+    },
+    "SMCV": {
+      "typeName": "SMCV",
+      "cost": 2500,
+      "strength": 800,
+      "speed": 4,
+      "sight": 5,
+      "techLevel": 2,
+      "prerequisites": [
+        [
+          "NAWEAP"
+        ]
+      ],
+      "buildTimeMultiplierFx": 65536,
+      "isInfantry": false,
+      "hasTurret": false,
+      "rot": 5,
+      "deploysInto": "NACNST",
+      "isHarvester": false,
+      "armor": 5,
+      "primaryWeapon": "",
+      "secondaryWeapon": "",
+      "guardRangeLeptons": 0,
+      "vetHasRof": false,
+      "eliteHasRof": false,
+      "vetHasStronger": false,
+      "eliteHasStronger": false,
+      "vetHasFirepower": false,
+      "eliteHasFirepower": false,
+      "vetHasFaster": false,
+      "eliteHasFaster": false
+    },
+    "HARV": {
+      "typeName": "HARV",
+      "cost": 1300,
+      "strength": 1000,
+      "speed": 5,
+      "sight": 4,
+      "techLevel": 1,
+      "prerequisites": [
+        [
+          "NAREFN"
+        ]
+      ],
+      "buildTimeMultiplierFx": 65536,
+      "isInfantry": false,
+      "hasTurret": true,
+      "rot": 5,
+      "isHarvester": true,
+      "harvesterCapacity": 40,
+      "armor": 5,
+      "primaryWeapon": "",
+      "secondaryWeapon": "",
+      "guardRangeLeptons": 0,
+      "vetHasRof": false,
+      "eliteHasRof": false,
+      "vetHasStronger": false,
+      "eliteHasStronger": false,
+      "vetHasFirepower": false,
+      "eliteHasFirepower": false,
+      "vetHasFaster": false,
+      "eliteHasFaster": false
+    },
+    "HTNK": {
+      "typeName": "HTNK",
+      "cost": 850,
+      "strength": 420,
+      "speed": 6,
+      "sight": 5,
+      "techLevel": 2,
+      "prerequisites": [
+        [
+          "NAWEAP"
+        ]
+      ],
+      "buildTimeMultiplierFx": 78643,
+      "isInfantry": false,
+      "hasTurret": true,
+      "rot": 5,
+      "isHarvester": false,
+      "armor": 5,
+      "primaryWeapon": "TANKCANNON",
+      "secondaryWeapon": "",
+      "guardRangeLeptons": 1536,
+      "vetHasRof": true,
+      "eliteHasRof": false,
+      "vetHasStronger": false,
+      "eliteHasStronger": false,
+      "vetHasFirepower": true,
+      "eliteHasFirepower": false,
+      "vetHasFaster": false,
+      "eliteHasFaster": true
+    }
+  },
+  "weapons": {
+    "RIFLE": {
+      "name": "RIFLE",
+      "damage": 18,
+      "rof": 18,
+      "rangeLeptons": 1024,
+      "minRangeLeptons": 0,
+      "burst": 1,
+      "warhead": "SMALLARMS",
+      "projectile": "BULLET"
+    },
+    "SENTRYGUN": {
+      "name": "SENTRYGUN",
+      "damage": 28,
+      "rof": 14,
+      "rangeLeptons": 1280,
+      "minRangeLeptons": 0,
+      "burst": 1,
+      "warhead": "ARMORPIERCING",
+      "projectile": "BULLET"
+    },
+    "TANKCANNON": {
+      "name": "TANKCANNON",
+      "damage": 55,
+      "rof": 42,
+      "rangeLeptons": 1280,
+      "minRangeLeptons": 0,
+      "burst": 1,
+      "warhead": "ARMORPIERCING",
+      "projectile": "SHELL"
+    }
+  },
+  "warheads": {
+    "SMALLARMS": {
+      "name": "SMALLARMS",
+      "versesByArmor": [
+        90,
+        90,
+        90,
+        45,
+        90,
+        12,
+        100,
+        90,
+        8,
+        90,
+        90
+      ],
+      "spreadLeptons": 0,
+      "cellSpreadLeptons": 0
+    },
+    "ARMORPIERCING": {
+      "name": "ARMORPIERCING",
+      "versesByArmor": [
+        70,
+        100,
+        100,
+        100,
+        100,
+        85,
+        60,
+        100,
+        55,
+        100,
+        100
+      ],
+      "spreadLeptons": 128,
+      "cellSpreadLeptons": 64
+    }
+  },
+  "projectiles": {
+    "BULLET": {
+      "name": "BULLET",
+      "inviso": true,
+      "arcing": false,
+      "rot": 0
+    },
+    "SHELL": {
+      "name": "SHELL",
+      "inviso": false,
+      "arcing": false,
+      "rot": 0
+    }
+  }
+}

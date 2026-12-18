@@ -1,0 +1,14 @@
+{
+  "temperate": {
+    "file": "temperate.png",
+    "tileW": 60,
+    "tileH": 30,
+    "variants": 16
+  },
+  "urban": {
+    "file": "urban.png",
+    "tileW": 60,
+    "tileH": 30,
+    "variants": 16
+  }
+}

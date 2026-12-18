@@ -1,0 +1,9 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/formats" },
+    { "path": "packages/sim" },
+    { "path": "packages/game" },
+    { "path": "packages/render" }
+  ]
+}

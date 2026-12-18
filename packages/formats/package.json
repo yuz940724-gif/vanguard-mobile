@@ -1,0 +1,17 @@
+{
+  "name": "@vanguard/formats",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Loaders for Westwood RA2/YR file formats: MIX, PAL, SHP(TS), VXL/HVA, TMP(TS), CSF, AUD, INI, MAP. Ported from / verified against the GPLv3 XCC library by Olaf van der Spek.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./*": "./dist/*.js"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

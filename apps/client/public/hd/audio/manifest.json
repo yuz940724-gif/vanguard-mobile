@@ -1,0 +1,91 @@
+{
+  "eva": {
+    "ConstructionComplete": "csof048",
+    "UnitReady": "csof062",
+    "LowPower": "csof053",
+    "UnitLost": "csof064",
+    "BaseUnderAttack": "csof054",
+    "Victory": "csof022",
+    "Defeat": "csof023",
+    "CannotDeploy": "csof063",
+    "UnitPromoted": "csof079",
+    "NewConstructionOptions": "csof049",
+    "SilosNeeded": "csof050",
+    "InsufficientFunds": "csof050",
+    "Training": "csof066",
+    "Building": "csof052",
+    "BattleControlOnline": "csof143"
+  },
+  "units": {
+    "E2": {
+      "select": "iconsea",
+      "move": "iconmoa",
+      "attack": "iconata"
+    },
+    "HTNK": {
+      "select": "vgrssea",
+      "move": "vgrsmoa",
+      "attack": "vgrsata"
+    },
+    "SMCV": {
+      "select": "vmcssea",
+      "move": "vmcsmoa",
+      "attack": "vmcsata"
+    },
+    "HARV": {
+      "select": "vwarsea",
+      "move": "vwarmoa",
+      "attack": "vwarata"
+    }
+  },
+  "files": {
+    "csof048": "csof048.wav",
+    "csof062": "csof062.wav",
+    "csof053": "csof053.wav",
+    "csof064": "csof064.wav",
+    "csof054": "csof054.wav",
+    "csof022": "csof022.wav",
+    "csof023": "csof023.wav",
+    "csof063": "csof063.wav",
+    "csof079": "csof079.wav",
+    "csof049": "csof049.wav",
+    "csof050": "csof050.wav",
+    "csof066": "csof066.wav",
+    "csof052": "csof052.wav",
+    "csof143": "csof143.wav",
+    "iconsea": "iconsea.wav",
+    "iconmoa": "iconmoa.wav",
+    "iconata": "iconata.wav",
+    "vgrssea": "vgrssea.wav",
+    "vgrsmoa": "vgrsmoa.wav",
+    "vgrsata": "vgrsata.wav",
+    "vmcssea": "vmcssea.wav",
+    "vmcsmoa": "vmcsmoa.wav",
+    "vmcsata": "vmcsata.wav",
+    "vwarsea": "vwarsea.wav",
+    "vwarmoa": "vwarmoa.wav",
+    "vwarata": "vwarata.wav",
+    "wpn_rifle": "wpn_rifle.wav",
+    "wpn_sentry": "wpn_sentry.wav",
+    "wpn_cannon": "wpn_cannon.wav",
+    "fx_impact_small": "fx_impact_small.wav",
+    "fx_impact_med": "fx_impact_med.wav",
+    "fx_explode_big": "fx_explode_big.wav",
+    "mus_iron_march": "music/mus_iron_march.wav",
+    "mus_tension_rise": "music/mus_tension_rise.wav"
+  },
+  "weapons": {
+    "RIFLE": "wpn_rifle",
+    "SENTRYGUN": "wpn_sentry",
+    "TANKCANNON": "wpn_cannon"
+  },
+  "effects": {
+    "impactSmall": "fx_impact_small",
+    "impactLarge": "fx_impact_med",
+    "explosionBig": "fx_explode_big"
+  },
+  "music": [
+    "mus_iron_march",
+    "mus_tension_rise"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "flash": {
+    "file": "flash.png",
+    "cols": 2,
+    "rows": 2,
+    "frameCount": 4,
+    "cellW": 32,
+    "cellH": 32
+  },
+  "piff": {
+    "file": "piff.png",
+    "cols": 3,
+    "rows": 3,
+    "frameCount": 7,
+    "cellW": 30,
+    "cellH": 30
+  },
+  "explomed": {
+    "file": "explomed.png",
+    "cols": 4,
+    "rows": 4,
+    "frameCount": 15,
+    "cellW": 130,
+    "cellH": 130
+  },
+  "explolrg": {
+    "file": "explolrg.png",
+    "cols": 5,
+    "rows": 5,
+    "frameCount": 21,
+    "cellW": 150,
+    "cellH": 150
+  }
+}

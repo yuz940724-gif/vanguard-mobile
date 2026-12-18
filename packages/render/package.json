@@ -1,0 +1,25 @@
+{
+  "name": "@vanguard/render",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Browser renderer: Three.js isometric terrain + SHP sprite drawing over the deterministic sim. Reads sim state, never writes it.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./*": "./dist/*.js"
+  },
+  "dependencies": {
+    "@vanguard/formats": "0.0.1",
+    "@vanguard/sim": "0.0.1",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.169.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

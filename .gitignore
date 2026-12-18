@@ -1,0 +1,42 @@
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+
+# LEGAL: no EA/Westwood asset may ever enter this repository, its releases, or CI.
+# Tests read the user's own install via the RA2_DIR env var instead.
+# (The committed original art under apps/client/public/{hd,chrome,free} is NOT
+# covered by this block — see docs/ASSETS.md for its provenance.)
+*.mix
+*.MIX
+*.mmx
+*.yro
+*.shp
+*.vxl
+*.hva
+*.pal
+*.csf
+*.aud
+*.bag
+*.idx
+*.big
+*.wsa
+*.vqa
+*.map
+*.tmp
+rulesmd.ini
+artmd.ini
+aimd.ini
+soundmd.ini
+assets/extracted/
+
+# local dev env (user machine paths, credentials)
+.env
+.env.*
+!.env.example
+
+# machine-local tooling state and session scratch
+.claude/
+scratchpad/
+.DS_Store
+apps/client/site-static/

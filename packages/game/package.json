@@ -1,0 +1,21 @@
+{
+  "name": "@vanguard/game",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Glue layer: maps loaded formats (rules db, maps) into plain-data sim inputs and hosts gameplay-system composition. Depends on both @vanguard/formats and @vanguard/sim.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./*": "./dist/*.js"
+  },
+  "dependencies": {
+    "@vanguard/formats": "0.0.1",
+    "@vanguard/sim": "0.0.1"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

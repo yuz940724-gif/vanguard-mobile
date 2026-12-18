@@ -1,0 +1,116 @@
+{
+  "temperate": {
+    "water": {
+      "file": "water/temperate-water.png",
+      "tileW": 60,
+      "tileH": 30
+    },
+    "shores": [
+      {
+        "dir": "E",
+        "file": "water/temperate-shore-E.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "W",
+        "file": "water/temperate-shore-W.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "N",
+        "file": "water/temperate-shore-N.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "S",
+        "file": "water/temperate-shore-S.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "NE",
+        "file": "water/temperate-shore-NE.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "SE",
+        "file": "water/temperate-shore-SE.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "SW",
+        "file": "water/temperate-shore-SW.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "NW",
+        "file": "water/temperate-shore-NW.png",
+        "tileW": 60,
+        "tileH": 30
+      }
+    ]
+  },
+  "urban": {
+    "water": {
+      "file": "water/urban-water.png",
+      "tileW": 60,
+      "tileH": 30
+    },
+    "shores": [
+      {
+        "dir": "E",
+        "file": "water/urban-shore-E.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "W",
+        "file": "water/urban-shore-W.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "N",
+        "file": "water/urban-shore-N.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "S",
+        "file": "water/urban-shore-S.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "NE",
+        "file": "water/urban-shore-NE.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "SE",
+        "file": "water/urban-shore-SE.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "SW",
+        "file": "water/urban-shore-SW.png",
+        "tileW": 60,
+        "tileH": 30
+      },
+      {
+        "dir": "NW",
+        "file": "water/urban-shore-NW.png",
+        "tileW": 60,
+        "tileH": 30
+      }
+    ]
+  }
+}

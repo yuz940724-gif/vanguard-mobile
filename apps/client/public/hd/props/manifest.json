@@ -1,0 +1,354 @@
+{
+  "TREE28": {
+    "file": "TREE28.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 114,
+    "anchor": "bottomCenter"
+  },
+  "TREE19": {
+    "file": "TREE19.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 56,
+    "anchor": "bottomCenter"
+  },
+  "TREE17": {
+    "file": "TREE17.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 80,
+    "anchor": "bottomCenter"
+  },
+  "TREE02": {
+    "file": "TREE02.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 69,
+    "anchor": "bottomCenter"
+  },
+  "TREE11": {
+    "file": "TREE11.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 89,
+    "anchor": "bottomCenter"
+  },
+  "TREE05": {
+    "file": "TREE05.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 73,
+    "anchor": "bottomCenter"
+  },
+  "TREE10": {
+    "file": "TREE10.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "TREE01": {
+    "file": "TREE01.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 108,
+    "anchor": "bottomCenter"
+  },
+  "TREE20": {
+    "file": "TREE20.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 85,
+    "anchor": "bottomCenter"
+  },
+  "TREE12": {
+    "file": "TREE12.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 154,
+    "anchor": "bottomCenter"
+  },
+  "TREE07": {
+    "file": "TREE07.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 82,
+    "anchor": "bottomCenter"
+  },
+  "TIBTRE02": {
+    "file": "TIBTRE02.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 79,
+    "anchor": "bottomCenter"
+  },
+  "TREE06": {
+    "file": "TREE06.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 101,
+    "anchor": "bottomCenter"
+  },
+  "TREE15": {
+    "file": "TREE15.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 69,
+    "height": 108,
+    "anchor": "bottomCenter"
+  },
+  "TREE03": {
+    "file": "TREE03.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 74,
+    "height": 80,
+    "anchor": "bottomCenter"
+  },
+  "TREE04": {
+    "file": "TREE04.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 78,
+    "height": 100,
+    "anchor": "bottomCenter"
+  },
+  "TREE08": {
+    "file": "TREE08.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 74,
+    "height": 86,
+    "anchor": "bottomCenter"
+  },
+  "TREE09": {
+    "file": "TREE09.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 76,
+    "height": 71,
+    "anchor": "bottomCenter"
+  },
+  "TREE13": {
+    "file": "TREE13.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 84,
+    "height": 84,
+    "anchor": "bottomCenter"
+  },
+  "TREE14": {
+    "file": "TREE14.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 80,
+    "height": 93,
+    "anchor": "bottomCenter"
+  },
+  "TREE16": {
+    "file": "TREE16.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 52,
+    "height": 66,
+    "anchor": "bottomCenter"
+  },
+  "TREE18": {
+    "file": "TREE18.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 48,
+    "height": 42,
+    "anchor": "bottomCenter"
+  },
+  "TIBTRE01": {
+    "file": "TIBTRE01.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 64,
+    "height": 84,
+    "anchor": "bottomCenter"
+  },
+  "TIBTRE03": {
+    "file": "TIBTRE03.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 60,
+    "height": 75,
+    "anchor": "bottomCenter"
+  },
+  "HDSTN01": {
+    "file": "HDSTN01.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 54,
+    "height": 41,
+    "anchor": "bottomCenter"
+  },
+  "POLE01": {
+    "file": "POLE01.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 30,
+    "height": 44,
+    "anchor": "bottomCenter"
+  },
+  "POLE02": {
+    "file": "POLE02.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 28,
+    "height": 39,
+    "anchor": "bottomCenter"
+  },
+  "LT_EUR01": {
+    "file": "LT_EUR01.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 34,
+    "height": 121,
+    "anchor": "bottomCenter"
+  },
+  "LT_GEN01": {
+    "file": "LT_GEN01.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 30,
+    "height": 78,
+    "anchor": "bottomCenter"
+  },
+  "LT_GEN02": {
+    "file": "LT_GEN02.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 34,
+    "height": 96,
+    "anchor": "bottomCenter"
+  },
+  "LT_GEN03": {
+    "file": "LT_GEN03.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 30,
+    "height": 97,
+    "anchor": "bottomCenter"
+  },
+  "LT_GEN04": {
+    "file": "LT_GEN04.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 32,
+    "height": 84,
+    "anchor": "bottomCenter"
+  },
+  "TRFF02": {
+    "file": "TRFF02.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 28,
+    "height": 110,
+    "anchor": "bottomCenter"
+  },
+  "TRFF03": {
+    "file": "TRFF03.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 40,
+    "height": 59,
+    "anchor": "bottomCenter"
+  },
+  "TRFF04": {
+    "file": "TRFF04.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 26,
+    "height": 78,
+    "anchor": "bottomCenter"
+  },
+  "SIGN01": {
+    "file": "SIGN01.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 46,
+    "height": 66,
+    "anchor": "bottomCenter"
+  },
+  "SIGN02": {
+    "file": "SIGN02.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 34,
+    "height": 74,
+    "anchor": "bottomCenter"
+  },
+  "SIGN03": {
+    "file": "SIGN03.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 30,
+    "height": 86,
+    "anchor": "bottomCenter"
+  },
+  "SIGN04": {
+    "file": "SIGN04.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 50,
+    "height": 70,
+    "anchor": "bottomCenter"
+  },
+  "SIGN05": {
+    "file": "SIGN05.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 34,
+    "height": 125,
+    "anchor": "bottomCenter"
+  },
+  "SIGN06": {
+    "file": "SIGN06.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 30,
+    "height": 83,
+    "anchor": "bottomCenter"
+  },
+  "LT_SGN01": {
+    "file": "LT_SGN01.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 48,
+    "height": 78,
+    "anchor": "bottomCenter"
+  },
+  "LT_SGN03": {
+    "file": "LT_SGN03.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 44,
+    "height": 98,
+    "anchor": "bottomCenter"
+  },
+  "TRFF01": {
+    "file": "TRFF01.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "width": 28,
+    "height": 60,
+    "anchor": "bottomCenter"
+  }
+}

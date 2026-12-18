@@ -1,0 +1,8 @@
+{
+  "default": "provinggrounds",
+  "maps": [
+    "provinggrounds",
+    "plains",
+    "straits"
+  ]
+}

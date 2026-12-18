@@ -1,0 +1,96 @@
+{
+  "NACNST": {
+    "file": "NACNST.png",
+    "foundationW": 4,
+    "foundationH": 4,
+    "trimmedW": 962,
+    "trimmedH": 918,
+    "trimX": 0,
+    "trimY": 0,
+    "anchor": "bottomCenter",
+    "retailOffsetXFrac": -0.013986013986013986,
+    "retailOffsetYFrac": 0.07692307692307693
+  },
+  "NAPOWR": {
+    "file": "NAPOWR.png",
+    "foundationW": 3,
+    "foundationH": 2,
+    "trimmedW": 875,
+    "trimmedH": 875,
+    "trimX": 0,
+    "trimY": 0,
+    "anchor": "bottomCenter",
+    "retailOffsetXFrac": 0.06904761904761905,
+    "retailOffsetYFrac": 0.09047619047619047
+  },
+  "NAHAND": {
+    "file": "NAHAND.png",
+    "foundationW": 2,
+    "foundationH": 2,
+    "trimmedW": 898,
+    "trimmedH": 912,
+    "trimX": 0,
+    "trimY": 0,
+    "anchor": "bottomCenter",
+    "retailOffsetXFrac": -0.003937007874015748,
+    "retailOffsetYFrac": -0.11614173228346457
+  },
+  "NAREFN": {
+    "file": "NAREFN.png",
+    "foundationW": 4,
+    "foundationH": 3,
+    "trimmedW": 983,
+    "trimmedH": 869,
+    "trimX": 0,
+    "trimY": 0,
+    "anchor": "bottomCenter",
+    "retailOffsetXFrac": -0.02857142857142857,
+    "retailOffsetYFrac": 0.04523809523809524
+  },
+  "NARADR": {
+    "file": "NARADR.png",
+    "foundationW": 2,
+    "foundationH": 2,
+    "trimmedW": 765,
+    "trimmedH": 949,
+    "trimX": 0,
+    "trimY": 0,
+    "anchor": "bottomCenter",
+    "retailOffsetXFrac": -0.004424778761061947,
+    "retailOffsetYFrac": 0.1084070796460177
+  },
+  "NAWEAP": {
+    "file": "NAWEAP.png",
+    "foundationW": 5,
+    "foundationH": 3,
+    "trimmedW": 907,
+    "trimmedH": 916,
+    "trimX": 0,
+    "trimY": 0,
+    "anchor": "bottomCenter",
+    "retailOffsetXFrac": 0.0673758865248227,
+    "retailOffsetYFrac": 0.0425531914893617
+  },
+  "NALASR": {
+    "file": "NALASR.png",
+    "foundationW": 1,
+    "foundationH": 1,
+    "trimmedW": 868,
+    "trimmedH": 925,
+    "trimX": 0,
+    "trimY": 0,
+    "anchor": "bottomCenter",
+    "retailOffsetXFrac": -0.006756756756756757,
+    "retailOffsetYFrac": 0.1891891891891892
+  },
+  "RUBBLE": {
+    "file": "RUBBLE.png",
+    "foundationW": 2,
+    "foundationH": 2,
+    "trimmedW": 959,
+    "trimmedH": 777,
+    "trimX": 0,
+    "trimY": 0,
+    "anchor": "bottomCenter"
+  }
+}

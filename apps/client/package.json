@@ -1,0 +1,25 @@
+{
+  "name": "@vanguard/client",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Vanguard mobile browser client with bundled original assets",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix ../.. run pack:mobile && vite --config mobile.config.mjs",
+    "build": "npm --prefix ../.. run build:mobile"
+  },
+  "dependencies": {
+    "@vanguard/formats": "0.0.1",
+    "@vanguard/game": "0.0.1",
+    "@vanguard/render": "0.0.1",
+    "@vanguard/sim": "0.0.1",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.6"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

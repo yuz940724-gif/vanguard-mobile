@@ -1,0 +1,22 @@
+{
+  "E2": {
+    "file": "E2.png",
+    "width": 196,
+    "height": 256
+  },
+  "HTNK": {
+    "file": "HTNK.png",
+    "width": 256,
+    "height": 225
+  },
+  "HARV": {
+    "file": "HARV.png",
+    "width": 256,
+    "height": 239
+  },
+  "SMCV": {
+    "file": "SMCV.png",
+    "width": 256,
+    "height": 256
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "temperate": [
+    {
+      "file": "temperate-sand.png",
+      "tileW": 60,
+      "tileH": 30,
+      "variants": 1,
+      "material": "sand",
+      "fileNames": [
+        "green",
+        "glat"
+      ]
+    },
+    {
+      "file": "temperate-roughgrass.png",
+      "tileW": 60,
+      "tileH": 30,
+      "variants": 1,
+      "material": "roughgrass",
+      "fileNames": [
+        "sandy",
+        "dlat"
+      ]
+    },
+    {
+      "file": "temperate-pavement.png",
+      "tileW": 60,
+      "tileH": 30,
+      "variants": 1,
+      "material": "pavement",
+      "fileNames": [
+        "plat"
+      ]
+    }
+  ],
+  "urban": [
+    {
+      "file": "urban-sand.png",
+      "tileW": 60,
+      "tileH": 30,
+      "variants": 1,
+      "material": "sand",
+      "fileNames": [
+        "green",
+        "glat"
+      ]
+    }
+  ]
+}
