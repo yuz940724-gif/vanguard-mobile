@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,height=device-height,initial-scale=1,viewport-fit=cover,user-scalable=no,maximum-scale=1"
+    />
+    <meta name="theme-color" content="#151818" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>先锋行动 · Vanguard</title>
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <script type="module" crossorigin src="./assets/index-BXLbXkQz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-8vfW2_WS.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="overlay"></div>
+    <main id="home">
+      <div class="art">
+        <div class="mark"><i></i> VANGUARD <span></span> RTS</div>
+        <div class="title">
+          <div class="call">野战指挥部 &nbsp; / &nbsp; 01</div>
+          <h1>先锋行动</h1>
+          <div class="sub">单人遭遇战　 ·　红方指挥官</div>
+        </div>
+      </div>
+      <section id="lobby">
+        <div class="lobbyhead"><b>战前部署</b><button id="guide">操作手册</button></div>
+        <div id="options">
+          <div class="label">选择战场 <span>1 V 1</span></div>
+          <div id="maps"></div>
+          <p id="intel"></p>
+          <div class="label">电脑难度</div>
+          <div id="difficulty">
+            <button value="easy">简单</button><button value="normal" class="active">标准</button
+            ><button value="hard">困难</button>
+          </div>
+          <div class="toggle">
+            <button id="fog" aria-pressed="false">动态迷雾</button
+            ><button aria-pressed="true" id="music">战场音乐</button>
+          </div>
+        </div>
+        <div id="begin">
+          <button id="start">开始对战 <b>»</b></button>
+          <small
+            >Vanguard Engine &nbsp; · &nbsp;
+            <a href="https://github.com/yuz940724-gif/vanguard-mobile" rel="noopener" target="_blank"
+              >源码与许可</a
+            ></small
+          >
+        </div>
+      </section>
+    </main>
+    <div id="load" hidden>
+      <section>
+        <b>先锋行动</b>
+        <p id="status">正在准备战场</p>
+        <progress value="0" max="100"></progress><button id="retry" hidden>重新加载</button>
+      </section>
+    </div>
+    <div id="hud" hidden>
+      <header>
+        <b class="myTeam"><i></i>红方</b><span class="cash" id="cash"></span><span id="power"></span
+        ><span id="timer"></span><button id="speed">2×</button
+        ><button id="pause" aria-label="暂停">Ⅱ</button>
+      </header>
+      <div id="mapbox">
+        <div id="mini"></div>
+        <label id="radar"></label>
+      </div>
+      <div id="brief"></div>
+      <div id="toast" hidden></div>
+      <div id="quick">
+        <button id="issue"></button><button id="homebase" aria-label="返回基地">基地</button>
+      </div>
+      <div id="dock">
+        <div id="info"></div>
+        <nav id="bars">
+          <button id="build">生产</button><button id="box">框选</button><button id="all">全军</button
+          ><button id="attack">进攻</button><button id="stop">停止</button><button id="teams">编队</button>
+        </nav>
+        <nav id="placing" hidden>
+          <button id="no">取消</button>
+          <div></div>
+          <button id="yes">确认建造</button>
+        </nav>
+      </div>
+      <div id="shade" hidden></div>
+      <aside id="produce" hidden>
+        <div class="rail">
+          <b>基地生产</b><span>长按取消一项</span><button id="close" aria-label="关闭生产面板">×</button>
+        </div>
+        <div id="cards"></div>
+        <div id="description">点选建筑生产，就绪后放置。</div>
+      </aside>
+      <div id="score"></div>
+    </div>
+    <div id="modal" hidden><section id="panel"></section></div>
+  </body>
+</html>

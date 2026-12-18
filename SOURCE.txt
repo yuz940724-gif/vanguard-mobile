@@ -1,0 +1,9 @@
+Vanguard Mobile | 先锋行动
+Copyright (C) 2026 Harshil Mathur and the Vanguard Engine contributors.
+Modified 2026-12-18. GPL-3.0-or-later. No warranty.
+Corresponding source and build instructions
+https://github.com/yuz940724-gif/vanguard-mobile/tree/f870285a390ad258c6f7ddffb4d9a87b9c19432a
+Upstream
+https://github.com/harshilmathur/openra2
+
+See LICENSE and THIRD_PARTY_NOTICES.txt.
